@@ -1,0 +1,5 @@
+# Findings that gitleaks reports and that are not credentials.
+# One fingerprint per line: <commit>:<file>:<rule>:<line>
+
+# export.json records the SHA-256 checksum of tokens.json (tests check it against the file).
+5f4d892e8704ce34eed84cd1ea61fe6ed4e9d875:export.json:generic-api-key:48
