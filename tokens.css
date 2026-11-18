@@ -1,0 +1,115 @@
+/* Bonham Technologies design system: tokens.
+   Generated from tokens.json by scripts/build.mjs. Do not edit by hand.
+   Daylight is the default. Night follows the operating system unless the page
+   sets data-theme="light" or data-theme="dark" on <html>. */
+
+:root {
+  --bg-ground: #f3f0e8;
+  --bg-surface: #fbfaf6;
+  --bg-sunken: #e8e4d9;
+  --bg-raised: #ffffff;
+  --ink-primary: #16181a;
+  --ink-muted: #4f5559;
+  --ink-subtle: #606569;
+  --line-hairline: #d8d2c4;
+  --line-strong: #8a8477;
+  --signal-fill: #ec5308;
+  --signal-on: #140f0c;
+  --signal-text: #b23f06;
+  --signal-tint: #fbe2d2;
+  --terrain: #2c5a4b;
+  --product-accent: var(--terrain);
+  --forest-fill: #2c5a4b;
+  --forest-on: #f3f0e8;
+  --forest-tint: #e6eae1;
+  --contour-line: #4f7a6b;
+  --ridge-far: #dcd7c9;
+  --ridge-mid: #a9bab0;
+  --ridge-near: #2c5a4b;
+  --status-ok: #26703a;
+  --status-warn: #8f5600;
+  --status-danger: #b8261b;
+  --status-info: #2a5a96;
+  --focus-ring: var(--status-info);
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --radius-none: 0;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --stroke-hairline: 1px;
+  --stroke-rule: 2px;
+  --shadow-overlay: 0 12px 32px rgba(22, 24, 26, 0.14), 0 0 0 1px rgba(22, 24, 26, 0.06);
+  --font-sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg-ground: #0f1113;
+    --bg-surface: #171a1d;
+    --bg-sunken: #0a0b0c;
+    --bg-raised: #1f2327;
+    --ink-primary: #ede9e0;
+    --ink-muted: #a6acb0;
+    --ink-subtle: #878d91;
+    --line-hairline: #2a2f34;
+    --line-strong: #6a7279;
+    --signal-fill: #ff6a1f;
+    --signal-on: #140f0c;
+    --signal-text: #ff8d52;
+    --signal-tint: #4a230d;
+    --terrain: #86b8a5;
+    --forest-fill: #1f3a33;
+    --forest-on: #ede9e0;
+    --forest-tint: #141c1a;
+    --contour-line: #33584d;
+    --ridge-far: #1a1f22;
+    --ridge-mid: #1f3a33;
+    --ridge-near: #2c5a4b;
+    --status-ok: #5cc27a;
+    --status-warn: #f0b03c;
+    --status-danger: #ff7a6e;
+    --status-info: #7aaef0;
+    --shadow-overlay: 0 12px 32px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(237, 233, 224, 0.06);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg-ground: #0f1113;
+  --bg-surface: #171a1d;
+  --bg-sunken: #0a0b0c;
+  --bg-raised: #1f2327;
+  --ink-primary: #ede9e0;
+  --ink-muted: #a6acb0;
+  --ink-subtle: #878d91;
+  --line-hairline: #2a2f34;
+  --line-strong: #6a7279;
+  --signal-fill: #ff6a1f;
+  --signal-on: #140f0c;
+  --signal-text: #ff8d52;
+  --signal-tint: #4a230d;
+  --terrain: #86b8a5;
+  --forest-fill: #1f3a33;
+  --forest-on: #ede9e0;
+  --forest-tint: #141c1a;
+  --contour-line: #33584d;
+  --ridge-far: #1a1f22;
+  --ridge-mid: #1f3a33;
+  --ridge-near: #2c5a4b;
+  --status-ok: #5cc27a;
+  --status-warn: #f0b03c;
+  --status-danger: #ff7a6e;
+  --status-info: #7aaef0;
+  --shadow-overlay: 0 12px 32px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(237, 233, 224, 0.06);
+  color-scheme: dark;
+}

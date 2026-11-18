@@ -1,0 +1,21 @@
+Bonham Technologies design system
+Copyright 2026 Bonham Technologies, LLC
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Not covered by that licence:
+
+- The fonts in fonts/. Archivo (Copyright 2020 The Archivo Project Authors) and
+  IBM Plex Mono (Copyright 2017 IBM Corp.) are licensed under the SIL Open Font
+  License, Version 1.1. See licenses/OFL-Archivo.txt and
+  licenses/OFL-IBM-Plex-Mono.txt.
+
+- The photographs in assets/Photography/. They are works of the U.S. National
+  Park Service and are in the public domain. See assets/Photography/README.md
+  for the source and credit of each.
+
+- The "Bonham Technologies" name, the wordmark and any logo. The Apache License
+  grants no permission to use them (section 6), except as needed to describe
+  the origin of this work. You may use these tokens, components and guidelines
+  in your own work, but not in a way that suggests it comes from or is endorsed
+  by Bonham Technologies.

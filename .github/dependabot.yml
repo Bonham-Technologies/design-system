@@ -1,0 +1,15 @@
+# Weekly updates for the GitHub Actions the workflow uses, pinned by commit SHA.
+# There are no other dependencies.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    rebase-strategy: "auto"
+    groups:
+      actions:
+        patterns:
+          - "*"

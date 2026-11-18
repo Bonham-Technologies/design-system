@@ -1,0 +1,50 @@
+{
+  "source": "The \"Bonham Technologies\" design system in Claude Design",
+  "sourceVersion": "1794976731-6287",
+  "exportedAt": "2026-11-18",
+  "note": "These files are copied from the design source unchanged. Change them there, then export again.",
+  "renamed": {
+    "GUIDELINES.md": "README.md"
+  },
+  "assets": {
+    "1ebce0b7d2049cf23d056b02ef0e052f": "assets/Photography/teton-cloudy-1600.jpg",
+    "a75ec4de59297fa1c1129f1e2611c290": "assets/Photography/teton-restivo-sunrise-1600.jpg",
+    "ea4c1e4389d6fb6f37699603e158f9f0": "assets/Photography/teton-morning-light-1600.jpg",
+    "e46aaf7b4199d6ef1ff12094ab44aff7": "assets/Photography/teton-schwabachers-landing-bw-1600.jpg"
+  },
+  "files": {
+    "GUIDELINES.md": "65a83050927975a96d89f7866e7a61f6cabbdb6439a82ac37fa37288f245d788",
+    "assets/Photography/README.md": "35ccf6e42e8a08c6b5c8fccce7513b5803caac3be990ecb938d3b006e3b4e3bf",
+    "assets/Photography/teton-cloudy-1600.jpg": "3fc1e3fffe710f766f39796577e70f30471340090c034995147d3ba16ce867e9",
+    "assets/Photography/teton-morning-light-1600.jpg": "a7154ba4c098179696d37e670738ee2fa7b5498a7ccb41041c48fa3d5991daf5",
+    "assets/Photography/teton-restivo-sunrise-1600.jpg": "e3e5f40b6ad9c7f7c5c19bb7daec764e65213fcf901bf58c313a16f3683de04b",
+    "assets/Photography/teton-schwabachers-landing-bw-1600.jpg": "5e19298619a975e610921d0f00e20d0701dc847b089fb4f94e46d87f8022549d",
+    "components/Button/README.md": "4f02ef9a14f68d98d88df9db00b43a6d6f56eed8d5dd14dfed5d240102c43e58",
+    "components/Button/preview.html": "7328db98ee016ac9f81f1bdf3946ed2867293c09c165a454f55d3ef1c97271c6",
+    "components/Cover/preview.html": "e93484b24caf65b8a060af4e23009a05fcbc9bbc5297b09c18a956c63a3b629f",
+    "components/Field/README.md": "0caa9144e97e920c2ada7d60bd0268b5e8808954902e14b5708555db175447a3",
+    "components/Field/preview.html": "a6ef1b3bccb7e91f738dc98bbcde8aaa4bf3c558c5b7e6eef237c6d3b94af3b3",
+    "components/Panel/README.md": "4b6e4e32da627bf98e6cae700d4ab8b8f2b77b116c96bdfc387d4e26eb661953",
+    "components/Panel/preview.html": "85d5b4e3363dfa066a41300e02863b7a4c7daf5265319992426ecde06fcc8204",
+    "components/ProductLockup/README.md": "2f59ae7bf48114c2bfca36241349b23507ca88c16bddbb8743e258a04d8e722f",
+    "components/ProductLockup/preview.html": "470db4436dd7d3cdde221187dae113b259debd8f35f155eb8927354ca15b4e83",
+    "components/Readout/README.md": "794454a5a47cdd817c0e67d214a63b035005e21380ac03b5c21c7ad4138c92f9",
+    "components/Readout/preview.html": "33acd3511fecc7ae0c672c0a0a509bae6d85681ad3d8f157a341a4b76bb1bb0f",
+    "components/Tag/README.md": "ede618eae134c8ee15a3f3eb05f82d7f0ccd47d896cf1dcf87c281c9c937654d",
+    "components/Tag/preview.html": "4a157059dda79bfb50c7b986718f0de59195e2fbcc42ec4a21757d5d068a00f3",
+    "components/Terminal/README.md": "814ba6611e646f928e04207128d465a31da58a965020cefdcfade4b7562518c8",
+    "components/Terminal/preview.html": "87bb20acb3d598f146c0e28da71a0c7f1a8d3f2156be86a5bce38a5be6a737f1",
+    "components/Terrain/README.md": "04f2cbc008d8f850390d945e5ff43dfab283a2b7b5aa88b9f1479562b43f7246",
+    "components/Terrain/preview.html": "3e84f42a1334eaf78cdf8321143e4e940af8e6bfdf3c98b1cf39fc1988b758ca",
+    "components/bundle.css": "15082d191a70b1831b3597c07f1cb0438bce1d9781e655b58b1af8ce3fe4061e",
+    "fonts/archivo-latin-wght-italic.woff2": "3d109f97a71d3d3d04d16e5c4b95be8f89146a55ebbed239b90f5a8c5d4f437a",
+    "fonts/archivo-latin-wght-normal.woff2": "8f704806dbedeaaeca334b11ec348bc3ac3a439d6431544b3afb54f534ee4967",
+    "fonts/ibm-plex-mono-latin-400-italic.woff2": "0840095faae86403735a8c04014b72cb29e7923646b222b360b7e8252932e4e3",
+    "fonts/ibm-plex-mono-latin-400-normal.woff2": "08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7",
+    "fonts/ibm-plex-mono-latin-500-normal.woff2": "01d285447409c8a588692162439a038b8cbd7871309ee20267b0d2d91c6e8e22",
+    "fonts/ibm-plex-mono-latin-600-normal.woff2": "0d1f0b8d0722224e32e9f28261bdc86c79115be73444ae5eceb73976a1bcdf83",
+    "licenses/OFL-Archivo.txt": "c3c8402eec0e31dc9a76851235b1c02a0bb821488b2db8e35bcc2ab60ca8fc2b",
+    "licenses/OFL-IBM-Plex-Mono.txt": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f",
+    "tokens.json": "f5abf080f7c80b5a5f42632da3c58491ebca916779a8a47b18079dfea6f97fda"
+  }
+}

@@ -1,0 +1,15 @@
+<!-- @dsCard group="Actions" height=150 subtitle="Static rendition" -->
+<div class="bt-root" style="padding: var(--space-6); display: grid; gap: var(--space-4);">
+  <div style="display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center;">
+    <a class="bt-button bt-button--primary" href="#">Start a project <span class="bt-button__arrow" aria-hidden="true">→</span></a>
+    <button class="bt-button bt-button--secondary" type="button">See the work</button>
+    <button class="bt-button bt-button--ghost" type="button">Read the docs</button>
+    <button class="bt-button bt-button--danger" type="button">Revoke key</button>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center;">
+    <button class="bt-button bt-button--primary bt-button--sm" type="button">Deploy</button>
+    <button class="bt-button bt-button--secondary bt-button--sm" type="button">Dry run</button>
+    <button class="bt-button bt-button--primary" type="button" disabled>Waiting on bundle</button>
+  </div>
+</div>
+<script>document.querySelectorAll('a[href="#"]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); }); });</script>

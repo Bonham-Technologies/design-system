@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bonham Technologies design system</title>
+<meta name="description" content="Every token and component of the Bonham Technologies design system, in Daylight and Night.">
+<!-- Generated from tokens.json and components/ by scripts/build.mjs. Do not edit by hand; edit scripts/preview.template.html. -->
+<script>
+  try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components/bundle.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; font-family: var(--font-sans); font-size: 16px; line-height: 24px; background: var(--bg-ground); color: var(--ink-primary); -webkit-font-smoothing: antialiased; }
+  a { color: var(--signal-text); text-underline-offset: 3px; }
+  a:hover { color: var(--ink-primary); }
+  a:focus-visible, button:focus-visible { outline: var(--stroke-rule) solid var(--focus-ring); outline-offset: 2px; }
+  .pv-wrap { max-width: 1200px; margin: 0 auto; padding: 0 var(--space-6); }
+  .pv-top { border-bottom: var(--stroke-hairline) solid var(--line-hairline); }
+  .pv-top .pv-wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-3) var(--space-6); min-height: 64px; padding-top: var(--space-2); padding-bottom: var(--space-2); }
+  .pv-wordmark { display: inline-flex; align-items: baseline; gap: var(--space-2); }
+  .pv-wordmark b { font-size: 22px; line-height: 1; font-weight: 800; letter-spacing: -0.01em; }
+  .pv-wordmark span { font-family: var(--font-mono); font-size: 10px; line-height: 1; font-weight: 500; letter-spacing: 0.08em; }
+  .pv-top-right { display: flex; align-items: center; gap: var(--space-4); }
+  .pv-intro { padding: var(--space-16) 0 var(--space-12); }
+  .pv-intro h1 { margin: 0 0 var(--space-4); font-size: clamp(36px, 6vw, 52px); line-height: 1.08; font-weight: 800; letter-spacing: -0.02em; max-width: 720px; }
+  .pv-intro p { margin: 0; max-width: 640px; font-size: 18px; line-height: 28px; color: var(--ink-muted); }
+  .pv-section { padding: var(--space-12) 0; border-top: var(--stroke-hairline) solid var(--line-hairline); }
+  .pv-section > h2 { margin: 0 0 var(--space-2); font-size: 26px; line-height: 32px; font-weight: 700; letter-spacing: -0.01em; }
+  .pv-section > p { margin: 0 0 var(--space-6); max-width: 720px; color: var(--ink-muted); }
+  .pv-section h3 { margin: 0 0 var(--space-3); font-size: 20px; line-height: 26px; font-weight: 600; }
+  .pv-section h3 a { margin-left: var(--space-3); font-size: 14px; line-height: 20px; font-weight: 600; }
+  .pv-list { list-style: none; margin: 0; padding: 0; border-top: var(--stroke-rule) solid var(--ink-primary); }
+  .pv-list li { display: grid; gap: var(--space-1) var(--space-4); align-items: center; padding: var(--space-3) 0; border-bottom: var(--stroke-hairline) solid var(--line-hairline); }
+  .pv-swatch { grid-template-columns: 40px 150px 80px 80px minmax(0, 1fr); }
+  .pv-swatch .pv-alias { grid-column: span 2; }
+  .pv-type { grid-template-columns: 110px 150px minmax(0, 1fr); }
+  .pv-type .pv-usage { grid-column: 3; }
+  .pv-scale { grid-template-columns: 150px 150px 120px minmax(0, 1fr); }
+  .pv-chip { width: 40px; height: 40px; border: var(--stroke-hairline) solid var(--line-hairline); }
+  .pv-name { font-weight: 600; overflow-wrap: anywhere; }
+  .pv-mono { font-family: var(--font-mono); font-size: 13px; line-height: 18px; font-weight: 500; }
+  .pv-dim { color: var(--ink-muted); }
+  .pv-usage { font-size: 14px; line-height: 20px; color: var(--ink-muted); }
+  .pv-sample { min-width: 0; overflow-wrap: anywhere; }
+  .pv-bar { display: block; height: 12px; background: var(--ink-primary); }
+  .pv-corner { display: block; width: 48px; height: 32px; border: var(--stroke-hairline) solid var(--line-strong); background: var(--bg-surface); }
+  .pv-rule { display: block; width: 96px; border-top-style: solid; border-top-color: var(--ink-primary); }
+  .pv-float { display: inline-block; padding: var(--space-2) var(--space-4); background: var(--bg-raised); border-radius: var(--radius-md); font-size: 14px; line-height: 20px; }
+  .pv-component { margin-top: var(--space-8); }
+  .pv-frame { border: var(--stroke-hairline) solid var(--line-hairline); overflow-x: auto; }
+  .pv-foot { padding: var(--space-8) 0; border-top: var(--stroke-hairline) solid var(--line-hairline); font-size: 14px; line-height: 20px; color: var(--ink-subtle); }
+  @media (max-width: 760px) {
+    .pv-swatch { grid-template-columns: 40px minmax(0, 1fr) auto auto; }
+    .pv-swatch .pv-alias { grid-column: span 2; justify-self: end; }
+    .pv-swatch .pv-usage { grid-column: 1 / -1; }
+    .pv-type, .pv-scale { grid-template-columns: minmax(0, 1fr) auto; }
+    .pv-type .pv-sample, .pv-type .pv-usage, .pv-scale .pv-draw, .pv-scale .pv-usage { grid-column: 1 / -1; }
+    .pv-intro { padding: var(--space-12) 0 var(--space-8); }
+  }
+</style>
+</head>
+<body>
+<header class="pv-top">
+  <div class="pv-wrap">
+    <span class="pv-wordmark"><b>BONHAM</b><span>TECHNOLOGIES</span></span>
+    <div class="pv-top-right">
+      <span class="bt-meta">Design system v<!-- BUILD:VERSION --></span>
+      <button class="bt-button bt-button--secondary bt-button--sm" type="button" id="theme-toggle" aria-pressed="false">Night</button>
+    </div>
+  </div>
+</header>
+
+<main class="pv-wrap">
+  <div class="pv-intro">
+    <h1>Every token and component, in both themes</h1>
+    <p>This page is built from <a href="tokens.json">tokens.json</a> and <a href="components/bundle.css">components/bundle.css</a>, so it always shows what the files hold. The rules for using them are in <a href="GUIDELINES.md">GUIDELINES.md</a>.</p>
+  </div>
+
+  <section class="pv-section" id="color">
+    <h2>Color</h2>
+    <p>Each chip shows the current theme. The two values beside it are Daylight, then Night.</p>
+    <ul class="pv-list">
+<!-- BUILD:COLORS -->
+    </ul>
+  </section>
+
+  <section class="pv-section" id="type">
+    <h2>Type</h2>
+    <p>Archivo for everything people read. IBM Plex Mono only for numbers, status and code.</p>
+    <ul class="pv-list">
+<!-- BUILD:TYPE -->
+    </ul>
+  </section>
+
+  <section class="pv-section" id="spacing">
+    <h2>Spacing</h2>
+    <p>A 4px base. Layout gaps snap to 8.</p>
+    <ul class="pv-list">
+<!-- BUILD:SPACING -->
+    </ul>
+  </section>
+
+  <section class="pv-section" id="shape">
+    <h2>Shape and lines</h2>
+    <p>Corners are square. Lines do the separating, and shadow is only for things that float.</p>
+    <ul class="pv-list">
+<!-- BUILD:RADIUS -->
+<!-- BUILD:STROKE -->
+<!-- BUILD:SHADOW -->
+    </ul>
+  </section>
+
+  <section class="pv-section" id="components">
+    <h2>Components</h2>
+    <p>Hand-written classes, prefixed <span class="pv-mono">bt-</span>. Every value is a token.</p>
+<!-- BUILD:COMPONENTS -->
+  </section>
+</main>
+
+<footer class="pv-foot">
+  <div class="pv-wrap">Apache-2.0. The fonts are under the SIL Open Font License 1.1. The photographs are public domain (U.S. National Park Service).</div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var button = document.getElementById('theme-toggle');
+    function isDark() {
+      var set = root.getAttribute('data-theme');
+      if (set) return set === 'dark';
+      return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    }
+    function label() {
+      var dark = isDark();
+      button.textContent = dark ? 'Daylight' : 'Night';
+      button.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    }
+    button.addEventListener('click', function () {
+      var next = isDark() ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      label();
+    });
+    document.querySelectorAll('a[href="#"]').forEach(function (a) {
+      a.addEventListener('click', function (e) { e.preventDefault(); });
+    });
+    label();
+  })();
+</script>
+</body>
+</html>

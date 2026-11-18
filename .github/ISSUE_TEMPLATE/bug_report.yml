@@ -1,0 +1,38 @@
+name: Problem report
+description: Something wrong in the tokens, components, fonts, preview page or build
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where is it?
+      options:
+        - Tokens (tokens.json, tokens.css)
+        - Components (components/)
+        - Fonts
+        - Guidelines or other documentation
+        - Preview page (index.html)
+        - Build script or checks
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: "e.g. 1.0.0 or abc1234"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What did you see?
+      description: What you expected, what happened instead, and in which theme (Daylight or Night).
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: How to see it
+      placeholder: |
+        1. ...
+        2. ...
